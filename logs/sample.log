@@ -1,0 +1,10 @@
+10:00:01 INFO CAMERA Connected
+10:00:02 INFO LIDAR Connected
+10:00:03 WARN MOTOR High temperature
+10:00:04 ERROR LIDAR Timeout
+10:00:05 ERROR CAMERA Frame dropped
+10:00:06 ERROR LIDAR Timeout
+10:00:07 INFO MOTOR Running
+10:00:08 ERROR LIDAR Timeout
+10:00:09 WARN LIDAR Obstacle detected
+10:00:10 INFO CAMERA Recovered
